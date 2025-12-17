@@ -1,22 +1,34 @@
-# **Decision Trees and Boosting (30 points)**  
+# Decision Trees and Boosting
 
-## **Overview**  
-In this assignment, you will explore decision trees and boosting methods, specifically focusing on AdaBoost. The assignment consists of three major parts:  
+This project explores **decision trees, random forests, and boosting**, with a focus on implementing **AdaBoost** from scratch. The goal is to understand how ensemble methods improve classification performance and how different parameters affect model behavior.
 
-1. **Decision Trees and Random Forests** – Using existing implementations to understand fundamental concepts.  
-2. **AdaBoost Implementation** – Implementing the AdaBoost algorithm from scratch using decision trees as base learners.  
-3. **Examine the Effect of Different Parameters** – Test your implementation and examine the effect of different parameters.
+---
 
+## Project Overview
+- Uses decision trees and random forests for baseline understanding
+- Implements the AdaBoost algorithm using decision trees as weak learners
+- Analyzes the impact of tree depth and ensemble size on performance
 
-## **Part 1: Decision Trees and Random Forests**  
-Implmement decision trees and random forests in decision_tree.py by simply using scikit-learn; see [here](https://scikit-learn.org/stable/modules/generated/sklearn.tree.DecisionTreeClassifier.html) and [here](https://scikit-learn.org/stable/modules/generated/sklearn.ensemble.RandomForestClassifier.html).  
+---
 
-## **Part 2: Boosting (AdaBoost Implementation)**  
-Implement AdaBoost from scratch in boosting.py. Complete the part that uses AdaBoost to train a model in decision_tree.py.
+## Implementation Details
+- `decision_tree.py`:
+  - Decision Tree classifier (using scikit-learn)
+  - Random Forest classifier (using scikit-learn)
+  - Integration of AdaBoost for training and evaluation
+- `boosting.py`:
+  - Custom implementation of the AdaBoost algorithm
 
-## **Part 3: Examine the Effect of Different Parameters (No Implemention Needed)**  
-After finishing the last two parts, run ``./decision_tree.sh``, which will generate a few plots to examine the effect of the depth of the tree models as well as the size of ensemble. Use these plots to get an idea of how these parameters affect the performance (and whehter your implementation seems correct). Note: 
+---
 
-- This might take up to 15 miniutes to finish.
-- If you are running this on Vocareum directly, you need to refresh the page for the png files to show up (so running it locally on your computer is recommended).
+## Features Implemented
+- Decision Trees
+- Random Forests
+- AdaBoost (from scratch)
+- Ensemble learning analysis
 
+---
+
+## How to Run
+```bash
+./decision_tree.sh
